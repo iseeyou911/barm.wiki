@@ -59,6 +59,13 @@ grunt.initConfig({
   }
 });
 ```
+
+##Directives
+###define
+Defining of local param, that visible only in current file, this param overwrite global param with same name for current file.
+####html
+<!--define
+
 ## Contributing
 In lieu of a formal styleguide, take care to maintain the existing coding style. Add unit tests for any new or changed functionality. Lint and test your code using [Grunt](http://gruntjs.com/).
 
