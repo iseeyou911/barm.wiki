@@ -62,7 +62,7 @@ grunt.initConfig({
 
 ##Directives
 ###define key=value
-Defining of local param, that visible only in current file, this param overwrite global param with same name for current file.
+Defining of local param with name - key and value - value, that visible only in current file, this param overwrite global param with same name for current file.
 ####html
 ```html
 <!--define key=value-->
@@ -85,7 +85,8 @@ Insert commented text to file
 -----result-----
 
 <script type="text/javascript" src="vendors/release/dojo/dojo-mini.js" ></script>
-<script type="text/javascript" src="vendors/release/dijit/dijit-mini.js" ></script><script type="text/javascript" src="vendors/release/dojox/dojox-mini.js" ></script>
+<script type="text/javascript" src="vendors/release/dijit/dijit-mini.js" ></script>
+<script type="text/javascript" src="vendors/release/dojox/dojox-mini.js" ></script>
 ```
 ####js
 ```js
