@@ -77,33 +77,43 @@ Insert commented text to file
 ####html
 ```html
 <!--insert
-        <script type="text/javascript" src="vendors/release/dojo/dojo-mini.js" ></script>
-        <script type="text/javascript" src="vendors/release/dijit/dijit-mini.js" ></script>
-        <script type="text/javascript" src="vendors/release/dojox/dojox-mini.js" ></script>
+<script type="text/javascript" src="vendors/release/dojo/dojo-mini.js" ></script>
+<script type="text/javascript" src="vendors/release/dijit/dijit-mini.js" ></script>
+<script type="text/javascript" src="vendors/release/dojox/dojox-mini.js" ></script>
 /insert-->
 
 -----result-----
 
 <script type="text/javascript" src="vendors/release/dojo/dojo-mini.js" ></script>
-        <script type="text/javascript" src="vendors/release/dijit/dijit-mini.js" ></script>
-        <script type="text/javascript" src="vendors/release/dojox/dojox-mini.js" ></script>
+<script type="text/javascript" src="vendors/release/dijit/dijit-mini.js" ></script><script type="text/javascript" src="vendors/release/dojox/dojox-mini.js" ></script>
 ```
 ####js
 ```js
 /*insert
-        var mode = 'dev'
+var mode = 'dev'
 /insert*/
 
 -----result-----
 
-
-        var mode = 'dev'
+var mode = 'dev'
 
 ```
 
-###replase to? Contributing
+###replase to? pattern? if?
+####attributes
+#####to
+
+#####pattern
 ###html
 ```html
+<!--replace to=^<script type="text/javascript" src="vendors/release/dojox/dojox-mini.js" ></script>^-->
+<script type="text/javascript" src="vendors/release/dojox/dojox-mini.js" ></script>
+<!--/replace-->
+
+-----result-----
+
+<script type="text/javascript" src="vendors/release/dojox/dojox-mini.js" ></script>
+
 ```
 ## Contributing
 In lieu of a formal styleguide, take care to maintain the existing coding style. Add unit tests for any new or changed functionality. Lint and test your code using [Grunt](http://gruntjs.com/).
