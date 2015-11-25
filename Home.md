@@ -61,11 +61,33 @@ grunt.initConfig({
 ```
 
 ##Directives
-###define
+###define key=value
 Defining of local param, that visible only in current file, this param overwrite global param with same name for current file.
 ####html
-<!--define
+```html
+<!--define key=value-->
+```
+####js
+```js
+//define key=value
+```
 
+###insert ?if
+Insert commented text to file
+####html
+```html
+<!--insert
+        <script type="text/javascript" src="vendors/release/dojo/dojo-mini.js" ></script>
+        <script type="text/javascript" src="vendors/release/dijit/dijit-mini.js" ></script>
+        <script type="text/javascript" src="vendors/release/dojox/dojox-mini.js" ></script>
+/insert-->
+```
+####js
+```js
+/*insert
+        var mode = 'dev'
+/insert*/
+```
 ## Contributing
 In lieu of a formal styleguide, take care to maintain the existing coding style. Add unit tests for any new or changed functionality. Lint and test your code using [Grunt](http://gruntjs.com/).
 
