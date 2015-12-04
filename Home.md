@@ -62,7 +62,7 @@ grunt.initConfig({
 
 ##Directives
 ###define key=value
-Defining of local param with name - key and value - value, that visible only in current file, this param overwrite global param with same name for current file.
+Defining of local param with name - key and value - value, that visible only in current file, this param will overwrite global param with same name for current file.
 ####html
 ```html
 <!--define key=value-->
@@ -73,7 +73,10 @@ Defining of local param with name - key and value - value, that visible only in 
 ```
 
 ###insert ?if
-Insert commented text to file
+Inserting of commented text to file
+#####if 
+condition statement, must be a simple equolity, such as _paramName_=_condition _(note both value of param with name _paramName_ and condition will be converted to String), or simple _paramName_, at this case condition will be true if param exists.
+
 ####html
 ```html
 <!--insert
@@ -101,10 +104,17 @@ var mode = 'dev'
 ```
 
 ###replase to? pattern? if?
-####attributes
-#####to
+Replacing of all text or substrings of text between open and close tags to text, that is specified at _to_ attribute.
 
-#####pattern
+####attributes
+#####to 
+text to replacement
+#####pattern 
+search regexp. If attribute is specified, then all substrings, found by regexp, will be replaced to text at _to_ attribute.
+#####if 
+condition statement, must be a simple equolity, such as _paramName_=_condition _(note both value of param with name _paramName_ and condition will be converted to String), or simple _paramName_, at this case condition will be true if param exists.
+
+
 ###html
 ```html
 <!--replace to=^<script type="text/javascript" src="vendors/release/dojox/dojox-mini.js" ></script>^-->
@@ -117,7 +127,7 @@ var mode = 'dev'
 
 ```
 ## Contributing
-In lieu of a formal styleguide, take care to maintain the existing coding style. Add unit tests for any new or changed functionality. Lint and test your code using [Grunt](http://gruntjs.com/).
+
 
 ## Release History
 _(Nothing yet)_
