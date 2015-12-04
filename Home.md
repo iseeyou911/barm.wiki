@@ -61,8 +61,8 @@ grunt.initConfig({
 ```
 
 ##Directives
-###define key=value
-Defining of local param with name - key and value - value, that visible only in current file, this param will overwrite global param with same name for current file.
+###define paramName=paramValue
+Defining of local param with _name_ - _paramName_ and _value_ - _paramValue_, that visible only in current file, this param will overwrite global param with same name for current file.
 ####html
 ```html
 <!--define key=value-->
@@ -75,7 +75,7 @@ Defining of local param with name - key and value - value, that visible only in 
 ###insert ?if
 Inserting of commented text to file
 #####if 
-condition statement, must be a simple equolity, such as _paramName_=_condition _(note both value of param with name _paramName_ and condition will be converted to String), or simple _paramName_, at this case condition will be true if param exists.
+condition statement, must be a simple equolity, such as _paramName_=_condition_ (note both value of param with name _paramName_ and condition will be converted to String), or simple _paramName_, at this case condition will be true if param exists.
 
 ####html
 ```html
